@@ -15,6 +15,10 @@ In practice, that means:
 - the system turns the result into developer-ready Jira tickets or an implementation PR
 - documentation can be generated and exported as Markdown or PDF
 
+## Team
+
+Built in a three-person team at the Finanz Informatik hackathon by Lennard Preusker, Jan Victornino Grundl and a third teammate. All three of us wrote code for the prototype. The original repository is [Lp04-Bruno/Hackathon-FLS-2026](https://github.com/Lp04-Bruno/Hackathon-FLS-2026); this is a fork of it.
+
 ## What The Prototype Does
 
 ### 1. Repository-aware chat

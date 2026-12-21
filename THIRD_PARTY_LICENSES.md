@@ -49,7 +49,7 @@ This list focuses on:
 | Component | Purpose | License / Notes |
 | --- | --- | --- |
 | Inter (via Google Fonts) | UI typography | Inter font is commonly distributed under SIL Open Font License 1.1; delivery through Google Fonts is also subject to Google service terms |
-| `assets/finanzinformatik-logo.jpg` | Identifies the hackathon challenge sponsor | Logo and name are trademarks of Finanz Informatik GmbH & Co. KG. Shown only to name the challenge this prototype was built for; it does not imply endorsement, and it is not covered by any licence of this repository. |
+| `assets/finanzinformatik-logo.jpg` | Identifies the hackathon challenge sponsor | Logo and name are trademarks of Finanz Informatik GmbH & Co. KG. Shown with Finanz Informatik's permission to name the challenge this prototype was built for. It does not imply endorsement, and it is not covered by any licence of this repository. |
 | Aline persona images and GIFs in `assets/` | Aline persona / UI mood images | Created by the hackathon team for this prototype. Not licensed for reuse outside this project. |
 
 ## External Services and Platforms
